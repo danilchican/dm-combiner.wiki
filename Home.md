@@ -1,3 +1,13 @@
-Welcome to the dm-combiner wiki!
+# HOME
 
-Here should be json testing data ... 
+* Available commands and params for them:
+  
+       1. 'k-means': ['n_clusters', 'max_iter', 'init', 'random_state'],
+       2. 'load': ['path', 'data_type', 'columns'],
+       3. 'save': ['data_type'],
+       4. 'normalize': ['norm', 'axis', 'copy', 'return_norm'],
+       5. 'scale': ['axis', 'with_mean', 'with_std', 'copy'],
+       6. 'pca': ['n_components'],
+
+
+
