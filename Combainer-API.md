@@ -1,6 +1,6 @@
 # HOME
 
-* Available commands and params for them:
+* Available commands and params for them (not finished yet):
   
        1. 'k-means': ['n_clusters', 'max_iter', 'init', 'random_state'],
        2. 'load': ['path', 'data_type', 'columns'],
