@@ -9,5 +9,31 @@
        5. 'scale': ['axis', 'with_mean', 'with_std', 'copy'],
        6. 'pca': ['n_components'],
 
+* Json Example 
 
+        json_ob = {
+          'command_1': {
+          'name': 'load',
+          'framework': 'scikit',
 
+          'params': {
+           },
+        }, 
+        'command_2': {
+           'name': 'k-means',
+           'framework': 'scikit',
+
+           'params': {
+              'n_clusters': 2
+            },
+          },
+ 
+        'command_3': {
+           'name': 'save',
+           'framework': 'scikit',
+
+           'params': {
+              'data_type': 'DataType',
+            },
+         },
+      }
