@@ -12,28 +12,30 @@
 * Json Example 
 
          {
-          'command_1': {
-          'name': 'load',
-          'framework': 'scikit',
+         "command_1": {
+         "name": "load",
+         "framework": "scikit",
 
-          'params': {
-           },
-        }, 
-        'command_2': {
-           'name': 'k-means',
-           'framework': 'scikit',
-
-           'params': {
-              'n_clusters': 2
-            },
-          },
+         "params": {
  
-        'command_3': {
-           'name': 'save',
-           'framework': 'scikit',
-
-           'params': {
-              'data_type': 'DataType',
-            },
          },
-      }
+         },
+
+        "command_2": {
+          "name": "k-means",
+          "framework": "scikit",
+
+        "params": {
+            "n_clusters": 2
+            },
+        },
+
+        "command_3": {
+          "name": "save",
+          "framework": "scikit",
+
+          "params": {
+            "data_type": "DataType",
+         },
+        },
+       }
