@@ -11,7 +11,7 @@
 
 * Json Example 
 
-        json_ob = {
+         {
           'command_1': {
           'name': 'load',
           'framework': 'scikit',
